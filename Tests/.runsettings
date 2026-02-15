@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+  <!-- NUnit Configuration -->
+  <NUnit>
+    <!-- Number of workers for parallel test execution -->
+    <NumberOfTestWorkers>4</NumberOfTestWorkers>
+    
+    <!-- Randomize test execution order -->
+    <RandomSeed>0</RandomSeed>
+    
+    <!-- Test timeout in milliseconds -->
+    <DefaultTimeout>60000</DefaultTimeout>
+    
+    <!-- Where to look for test assemblies -->
+    <Where>cat != Manual</Where>
+  </NUnit>
+
+  <!-- Test Adapter Configuration -->
+  <RunConfiguration>
+    <!-- Maximum number of parallel test assemblies -->
+    <MaxCpuCount>0</MaxCpuCount>
+    
+    <!-- Batch size for parallel execution -->
+    <BatchSize>10</BatchSize>
+    
+    <!-- Test results directory -->
+    <ResultsDirectory>./TestResults</ResultsDirectory>
+    
+    <!-- Target platform -->
+    <TargetPlatform>x64</TargetPlatform>
+    
+    <!-- Target framework -->
+    <TargetFrameworkVersion>net10.0</TargetFrameworkVersion>
+    
+    <!-- Test execution timeout -->
+    <TestSessionTimeout>3600000</TestSessionTimeout>
+  </RunConfiguration>
+
+  <!-- Logging Configuration -->
+  <LoggerRunSettings>
+    <Loggers>
+      <Logger friendlyName="console" enabled="True">
+        <Configuration>
+          <Verbosity>normal</Verbosity>
+        </Configuration>
+      </Logger>
+      <Logger friendlyName="trx" enabled="True">
+        <Configuration>
+          <LogFileName>TestResults.trx</LogFileName>
+        </Configuration>
+      </Logger>
+    </Loggers>
+  </LoggerRunSettings>
+</RunSettings>

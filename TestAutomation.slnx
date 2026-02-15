@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ApiService/ApiService.csproj" />
+  <Project Path="Core/Core.csproj" />
+  <Project Path="Database/Database.csproj" />
+  <Project Path="PageObjects/PageObjects.csproj" />
+  <Project Path="Tests/Tests.csproj" />
+</Solution>
